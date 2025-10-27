@@ -1,0 +1,6 @@
+c:\users\admin\documents\visual studio 2015\Projects\star\star\bin\Debug\star.exe.config
+c:\users\admin\documents\visual studio 2015\Projects\star\star\bin\Debug\star.exe
+c:\users\admin\documents\visual studio 2015\Projects\star\star\bin\Debug\star.pdb
+c:\users\admin\documents\visual studio 2015\Projects\star\star\obj\Debug\star.csprojResolveAssemblyReference.cache
+c:\users\admin\documents\visual studio 2015\Projects\star\star\obj\Debug\star.exe
+c:\users\admin\documents\visual studio 2015\Projects\star\star\obj\Debug\star.pdb

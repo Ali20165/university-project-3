@@ -1,0 +1,6 @@
+c:\users\admin\documents\visual studio 2015\Projects\exercise 3\exercise 3\bin\Debug\exercise 3.exe.config
+c:\users\admin\documents\visual studio 2015\Projects\exercise 3\exercise 3\bin\Debug\exercise 3.exe
+c:\users\admin\documents\visual studio 2015\Projects\exercise 3\exercise 3\bin\Debug\exercise 3.pdb
+c:\users\admin\documents\visual studio 2015\Projects\exercise 3\exercise 3\obj\Debug\exercise 3.csprojResolveAssemblyReference.cache
+c:\users\admin\documents\visual studio 2015\Projects\exercise 3\exercise 3\obj\Debug\exercise 3.exe
+c:\users\admin\documents\visual studio 2015\Projects\exercise 3\exercise 3\obj\Debug\exercise 3.pdb

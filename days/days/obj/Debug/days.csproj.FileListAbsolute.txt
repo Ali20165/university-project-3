@@ -1,0 +1,6 @@
+c:\users\admin\documents\visual studio 2015\Projects\days\days\bin\Debug\days.exe.config
+c:\users\admin\documents\visual studio 2015\Projects\days\days\bin\Debug\days.exe
+c:\users\admin\documents\visual studio 2015\Projects\days\days\bin\Debug\days.pdb
+c:\users\admin\documents\visual studio 2015\Projects\days\days\obj\Debug\days.csprojResolveAssemblyReference.cache
+c:\users\admin\documents\visual studio 2015\Projects\days\days\obj\Debug\days.exe
+c:\users\admin\documents\visual studio 2015\Projects\days\days\obj\Debug\days.pdb
